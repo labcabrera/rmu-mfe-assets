@@ -1254,6 +1254,8 @@
   "surprise-declaration-help": "Sorprendido: pierde los 2 primeros PA, o 1 si supera una Percepción. Desprevenido: sin iniciativa ni acciones en este asalto.",
   "surprised-lost-ap_one": "(-{{count}} PA)",
   "surprised-lost-ap_other": "(-{{count}} PA)",
+  "tactical-board-create": "Crear tablero",
+  "tactical-board-open": "Abrir tablero",
   "tactical-game-finished": "Partida táctica finalizada",
   "tactical-game-finished-at": "Finalizada el {{date}}",
   "tactical-game-finished-read-only": "La partida ha finalizado: es de solo lectura.",

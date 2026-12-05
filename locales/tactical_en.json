@@ -1254,6 +1254,8 @@
   "surprise-declaration-help": "Surprised: loses the first 2 AP, or 1 after a successful Perception. Flatfooted: no initiative and no actions this round.",
   "surprised-lost-ap_one": "(-{{count}} AP)",
   "surprised-lost-ap_other": "(-{{count}} AP)",
+  "tactical-board-create": "Create board",
+  "tactical-board-open": "Open board",
   "tactical-game-finished": "Tactical game finished",
   "tactical-game-finished-at": "Finished on {{date}}",
   "tactical-game-finished-read-only": "The game is finished: it is read-only.",

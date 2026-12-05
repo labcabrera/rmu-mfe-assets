@@ -24,7 +24,7 @@ const LOCALES = join(SCRIPTS, '..', 'locales');
 const WORKSPACE = join(SCRIPTS, '..', '..');
 const LANGUAGES = ['en', 'es'];
 // MFEs with a namespace of their own. The shell is always loaded and items is small, so both stay in common.
-const SPLIT = ['core', 'strategic', 'tactical', 'npcs', 'spells'];
+const SPLIT = ['core', 'strategic', 'tactical', 'tactical-board', 'npcs', 'spells'];
 const SOURCE_DIRS = ['src', 'tables', 'scripts', 'data'];
 const EXTENSIONS = new Set(['.ts', '.tsx', '.js', '.jsx', '.mjs', '.cjs', '.json']);
 const SKIP = new Set(['node_modules', 'dist', 'coverage', 'build', '.git']);

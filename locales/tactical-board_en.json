@@ -119,6 +119,8 @@
   "board-view-attacks-help": "A line from each attacker to its target; dashed until the attack is applied.",
   "board-view-engagement": "Engagement range",
   "board-view-engagement-help": "Shaded zone the melee weapon of each actor reaches. Not for ranged weapons.",
+  "board-view-health": "Hit points",
+  "board-view-health-help": "A bar over each token with the hit points it has left: green, yellow from half down, red from a quarter down.",
   "board-view-images": "Images",
   "board-view-images-help": "Tokens with the image of each actor instead of a flat color; the edge keeps the color of the side.",
   "board-view-movement-markers": "Movement",

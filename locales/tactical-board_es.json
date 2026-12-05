@@ -119,6 +119,8 @@
   "board-view-attacks-help": "Una línea de cada atacante a su objetivo; discontinua hasta que se aplica el ataque.",
   "board-view-engagement": "Alcance de combate",
   "board-view-engagement-help": "Zona sombreada a la que llega el arma cuerpo a cuerpo de cada actor. No para armas a distancia.",
+  "board-view-health": "Puntos de vida",
+  "board-view-health-help": "Una barra sobre cada ficha con los puntos de vida que le quedan: verde, amarilla desde la mitad, roja desde un cuarto.",
   "board-view-images": "Imágenes",
   "board-view-images-help": "Fichas con la imagen de cada actor en lugar de un color plano; el borde mantiene el color del bando.",
   "board-view-movement-markers": "Movimiento",

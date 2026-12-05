@@ -121,6 +121,8 @@
   "board-view": "Ver",
   "board-view-engagement": "Alcance de combate",
   "board-view-engagement-help": "Zona sombreada a la que llega el arma cuerpo a cuerpo de cada actor. No para armas a distancia.",
+  "board-view-paces": "Círculos de movimiento",
+  "board-view-paces-help": "Alrededor del actor seleccionado, hasta dónde llega en una fase a cada ritmo.",
   "board-zoom": "Zoom del mapa",
   "board-zoom-in": "Acercar",
   "board-zoom-out": "Alejar"

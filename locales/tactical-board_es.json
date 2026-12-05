@@ -117,6 +117,8 @@
   "board-view-attacks-help": "Una línea de cada atacante a su objetivo; discontinua hasta que se aplica el ataque.",
   "board-view-engagement": "Alcance de combate",
   "board-view-engagement-help": "Zona sombreada a la que llega el arma cuerpo a cuerpo de cada actor. No para armas a distancia.",
+  "board-view-images": "Imágenes",
+  "board-view-images-help": "Fichas con la imagen de cada actor en lugar de un color plano; el borde mantiene el color del bando.",
   "board-view-paces": "Círculos de movimiento",
   "board-view-paces-help": "Alrededor del actor seleccionado, hasta dónde llega en una fase a cada ritmo.",
   "board-view-paths": "Flechas de movimiento",

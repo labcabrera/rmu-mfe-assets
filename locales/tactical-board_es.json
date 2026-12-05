@@ -118,6 +118,9 @@
   "board-unplaced-none": "Todos los actores de la partida están en el tablero.",
   "board-unplaced-readonly": "El director de juego todavía no ha colocado a estos actores.",
   "board-version-conflict": "Otra sesión ha cambiado el tablero. Se ha vuelto a cargar; tus cambios no se han guardado.",
+  "board-view": "Ver",
+  "board-view-engagement": "Alcance de combate",
+  "board-view-engagement-help": "Zona sombreada a la que llega el arma cuerpo a cuerpo de cada actor. No para armas a distancia.",
   "board-zoom": "Zoom del mapa",
   "board-zoom-in": "Acercar",
   "board-zoom-out": "Alejar"

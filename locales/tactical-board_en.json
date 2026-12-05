@@ -118,6 +118,9 @@
   "board-unplaced-none": "Every actor of the game is on the board.",
   "board-unplaced-readonly": "The game master has not placed these actors yet.",
   "board-version-conflict": "Another session changed the board. It has been loaded again; your changes were not saved.",
+  "board-view": "View",
+  "board-view-engagement": "Engagement range",
+  "board-view-engagement-help": "Shaded zone the melee weapon of each actor reaches. Not for ranged weapons.",
   "board-zoom": "Map zoom",
   "board-zoom-in": "Zoom in",
   "board-zoom-out": "Zoom out"

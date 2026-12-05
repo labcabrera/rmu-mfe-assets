@@ -747,6 +747,7 @@
   "morale-outcome-obeys": "They obey",
   "morale-outcome-refuses": "They refuse",
   "morale-outcome-refuses-hostile": "They refuse, and turn hostile",
+  "movement-action-not-found": "This movement is no longer in the current round.",
   "movement-actor": "Actor",
   "movement-ap": "AP of movement",
   "movement-ap-cost": "AP",

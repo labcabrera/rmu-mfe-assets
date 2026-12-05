@@ -747,6 +747,7 @@
   "morale-outcome-obeys": "Obedecen",
   "morale-outcome-refuses": "Se niegan",
   "morale-outcome-refuses-hostile": "Se niegan y se vuelven hostiles",
+  "movement-action-not-found": "Este movimiento ya no está en la ronda actual.",
   "movement-actor": "Actor",
   "movement-ap": "PA de movimiento",
   "movement-ap-cost": "PA",

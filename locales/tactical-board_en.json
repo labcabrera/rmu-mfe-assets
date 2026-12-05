@@ -123,6 +123,8 @@
   "board-view-engagement-help": "Shaded zone the melee weapon of each actor reaches. Not for ranged weapons.",
   "board-view-paces": "Movement circles",
   "board-view-paces-help": "Around the selected actor, how far it gets in a phase at each pace.",
+  "board-view-paths": "Movement arrows",
+  "board-view-paths-help": "Where each declared movement goes and the trail of the ones already made.",
   "board-zoom": "Map zoom",
   "board-zoom-in": "Zoom in",
   "board-zoom-out": "Zoom out"

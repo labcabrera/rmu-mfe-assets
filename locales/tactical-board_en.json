@@ -129,6 +129,8 @@
   "board-view-paces-help": "Around the selected actor, how far it gets in a phase at each pace.",
   "board-view-paths": "Movement arrows",
   "board-view-paths-help": "Where each declared movement goes and the trail of the ones already made.",
+  "board-view-weapon-ranges": "Weapon ranges",
+  "board-view-weapon-ranges-help": "Around a selected actor with a ranged weapon, how far each of its range bands goes and what it adds to the attack.",
   "board-zoom": "Map zoom",
   "board-zoom-in": "Zoom in",
   "board-zoom-out": "Zoom out"

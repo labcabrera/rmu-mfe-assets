@@ -229,7 +229,7 @@
   "board-version-conflict": "Another session changed the board. It has been loaded again; your changes were not saved.",
   "board-view": "View",
   "board-view-action-markers": "Action status",
-  "board-view-action-markers-help": "A dot over each token: green can act in this phase, amber is acting, blue is done here with action points left in the round.",
+  "board-view-action-markers-help": "A dot over each token: blue has declared no action this round, amber has actions not resolved yet, grey has resolved every action it declared.",
   "board-view-attacks": "Attacks",
   "board-view-attacks-help": "A line from each attacker to its target; dashed until the attack is applied.",
   "board-view-engagement": "Engagement range",

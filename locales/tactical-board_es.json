@@ -229,7 +229,7 @@
   "board-version-conflict": "Otra sesión ha cambiado el tablero. Se ha vuelto a cargar; tus cambios no se han guardado.",
   "board-view": "Ver",
   "board-view-action-markers": "Estado de acción",
-  "board-view-action-markers-help": "Un punto sobre cada ficha: verde puede actuar en esta fase, ámbar está actuando, azul ha terminado aquí y le quedan puntos de acción en la ronda.",
+  "board-view-action-markers-help": "Un punto sobre cada ficha: azul no ha declarado acciones en esta ronda, naranja tiene acciones sin resolver, gris ha resuelto todas las que declaró.",
   "board-view-attacks": "Ataques",
   "board-view-attacks-help": "Una línea de cada atacante a su objetivo; discontinua hasta que se aplica el ataque.",
   "board-view-engagement": "Alcance de combate",

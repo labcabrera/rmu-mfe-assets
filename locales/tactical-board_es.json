@@ -66,6 +66,8 @@
   "board-dimensions-invalid": "El ancho, el alto y la cuadrícula deben ser positivos, la cuadrícula debe caber en el tablero y ningún lado puede superar los 6000′.",
   "board-dimensions-width": "Ancho (pies)",
   "board-edit": "Editar tablero",
+  "board-effects-none": "Sin efectos",
+  "board-effects-title": "Efectos de {{name}}",
   "board-face": "Encarar…",
   "board-face-help": "Haz clic en el mapa hacia donde mira. Al moverse también se gira hacia donde va.",
   "board-face-hint": "Haz clic hacia donde mira {{name}}.",

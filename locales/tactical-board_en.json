@@ -235,7 +235,7 @@
   "board-view-attacks": "Attacks",
   "board-view-attacks-help": "A line from each attacker to its target; dashed until the attack is applied.",
   "board-view-engagement": "Engagement range",
-  "board-view-engagement-help": "Shaded zone the melee weapon of each actor reaches. Not for ranged weapons. With a facing, its flanks are amber and its rear red.",
+  "board-view-engagement-help": "Faint zone, in the color of each actor, that its melee weapon reaches. Not for ranged weapons. With a facing, its flanks are a little stronger and its rear the strongest.",
   "board-view-health": "Hit points",
   "board-view-health-help": "A bar over each token with the hit points it has left: green, yellow from half down, red from a quarter down.",
   "board-view-images": "Images",

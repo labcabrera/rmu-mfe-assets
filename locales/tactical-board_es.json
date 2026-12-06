@@ -235,7 +235,7 @@
   "board-view-attacks": "Ataques",
   "board-view-attacks-help": "Una línea de cada atacante a su objetivo; discontinua hasta que se aplica el ataque.",
   "board-view-engagement": "Alcance de combate",
-  "board-view-engagement-help": "Zona sombreada a la que llega el arma cuerpo a cuerpo de cada actor. No para armas a distancia. Con orientación, los flancos van en ámbar y la espalda en rojo.",
+  "board-view-engagement-help": "Zona tenue, del color de cada actor, que alcanza su arma cuerpo a cuerpo. No para armas a distancia. Con encaramiento, los flancos se ven algo más marcados y la espalda la que más.",
   "board-view-health": "Puntos de vida",
   "board-view-health-help": "Una barra sobre cada ficha con los puntos de vida que le quedan: verde, amarilla desde la mitad, roja desde un cuarto.",
   "board-view-images": "Imágenes",

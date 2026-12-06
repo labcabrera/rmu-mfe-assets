@@ -615,6 +615,7 @@
   "strenuous-failure-help": "Falló una actividad extenuante mientras la herida se recuperaba: vuelve a estar activa, pierde su recuperación y necesita un nuevo tratamiento antes de la siguiente tirada de recuperación.",
   "strenuous-failure-retreat": "Tratar de nuevo",
   "stride-modifiers": "Modificadores de zancada",
+  "style-ability": "Habilidad",
   "style-free-ranks-chip": "{{ranks}} libres (+{{bonus}} BO)",
   "style-free-ranks-help": "Rangos no asignados a habilidades: +2 a la BO cada uno, máximo +10, al luchar con el estilo. Las asignaciones son permanentes.",
   "style-ranks": "{{ranks}} rangos",

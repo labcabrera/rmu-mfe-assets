@@ -615,6 +615,7 @@
   "strenuous-failure-help": "A strenuous activity failed while the injury recovered: it is active again, loses its recovery and needs a new treatment before the next recovery roll.",
   "strenuous-failure-retreat": "Treat again",
   "stride-modifiers": "Stride modifiers",
+  "style-ability": "Ability",
   "style-free-ranks-chip": "{{ranks}} free (+{{bonus}} OB)",
   "style-free-ranks-help": "Ranks not allocated to abilities: +2 OB each, at most +10, while fighting in the style. Allocations are permanent.",
   "style-ranks": "{{ranks}} ranks",

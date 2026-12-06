@@ -66,6 +66,8 @@
   "board-dimensions-invalid": "Width, height and grid must be positive, the grid must fit in the board and no side may exceed 6000′.",
   "board-dimensions-width": "Width (ft)",
   "board-edit": "Edit board",
+  "board-effects-none": "No effects",
+  "board-effects-title": "Effects of {{name}}",
   "board-face": "Face…",
   "board-face-help": "Click the map where it looks. Moving also turns it the way it goes.",
   "board-face-hint": "Click where {{name}} faces.",

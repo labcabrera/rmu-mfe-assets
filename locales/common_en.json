@@ -4497,6 +4497,8 @@
   "recovery-rule-healing-type": "The care the injury got ({{healingType}}): no care is a big penalty, medicine helps and magic or herbs help most.",
   "recovery-rule-injury-penalty": "The worse the wound, the harder it heals: its penalty is subtracted.",
   "recovery-rule-partial-success": "The treatment was only a partial success: the medical table gives this modifier to the recovery.",
+  "recruit": "Recruit",
+  "recruit-reroll": "Roll again ({{gold}} gold)",
   "reflexes": "Reflexes",
   "refresh": "Refresh",
   "region": "Region",

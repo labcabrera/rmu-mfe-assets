@@ -4565,6 +4565,8 @@
   "recovery-rule-healing-type": "Los cuidados que recibió la herida ({{healingType}}): sin cuidados es una gran penalización, la medicina ayuda y la magia o las hierbas ayudan más.",
   "recovery-rule-injury-penalty": "Cuanto peor es la herida, peor se cura: se resta su penalización.",
   "recovery-rule-partial-success": "El tratamiento solo fue un éxito parcial: la tabla médica da este modificador a la recuperación.",
+  "recruit": "Reclutar",
+  "recruit-reroll": "Volver a tirar ({{gold}} de oro)",
   "reflexes": "Reflejos",
   "refresh": "Recargar",
   "region": "Región",

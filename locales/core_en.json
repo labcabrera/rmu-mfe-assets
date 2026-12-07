@@ -200,5 +200,10 @@
   "total-roll": "Total roll",
   "trait-cost-dp": "{{cost}} DP",
   "unskilled-bonus": "Unskilled {{value}}",
-  "unskilled-maneuver-hint": "A character without ranks in this skill rolls the maneuver with this bonus"
+  "unskilled-maneuver-hint": "A character without ranks in this skill rolls the maneuver with this bonus",
+  "warband-costs": "Warband costs",
+  "warband-costs-clear": "Remove costs",
+  "warband-costs-help": "Gold a warband pays to recruit a character of each race, by level. A race without costs can not be recruited.",
+  "warband-costs-incomplete": "Fill in the five levels",
+  "warband-costs-saved": "Costs saved"
 }

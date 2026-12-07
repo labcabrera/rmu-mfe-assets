@@ -200,5 +200,10 @@
   "total-roll": "Tirada total",
   "trait-cost-dp": "{{cost}} PD",
   "unskilled-bonus": "Sin entrenamiento {{value}}",
-  "unskilled-maneuver-hint": "Un personaje sin rangos en esta habilidad tira la maniobra con este bono"
+  "unskilled-maneuver-hint": "Un personaje sin rangos en esta habilidad tira la maniobra con este bono",
+  "warband-costs": "Costes de banda",
+  "warband-costs-clear": "Quitar costes",
+  "warband-costs-help": "Oro que paga una banda por reclutar un personaje de cada raza, por nivel. Una raza sin costes no se puede reclutar.",
+  "warband-costs-incomplete": "Rellena los cinco niveles",
+  "warband-costs-saved": "Costes guardados"
 }

@@ -1,0 +1,40 @@
+@startuml c4-component
+!include <C4/C4_Component>
+
+title rmu-mfe-assets - Components
+
+System_Ext(frontends, "RMU micro frontends", "rmu-mfe-shell and the remotes it loads.")
+System_Ext(media_api, "rmu-api-media", "Lists the base images.")
+System_Ext(workspace, "Workspace checkouts", "Sources of the micro frontends, the shared library and the APIs, and the attack tables.")
+System_Ext(mongo, "Local MongoDB", "Database of the local stack of rmu-platform.")
+
+System_Boundary(assets, "rmu-mfe-assets") {
+  Component(images, "Base images", "PNG and JPEG files", "images/<category>/: one folder per image category.")
+  Component(locales, "Locales", "JSON files", "locales/<namespace>_{en,es}.json and locales/spell-text/.")
+  Component(manifest, "Manifest builder", "Node.js", "Writes images/manifest.json, the list of base images, and checks the folders.")
+  Component(thumbs, "Thumbnail builder", "Node.js, sharp", "Writes the WebP thumbnails images/thumbs/{128,512}/.")
+  Component(convert, "Image converter", "Node.js, sharp", "Scales new images down to the size the application uses.")
+  Component(locale_checks, "Locale checks", "Node.js", "Language pairs, key order, missing translations and the split in namespaces.")
+  Component(text_checks, "Text coverage checks", "Node.js, mongosh", "Translations of the attack table texts, the spells and the skills.")
+  Component(code_refs, "Image reference check", "Node.js", "Image paths written in the frontends exist.")
+  Component(server, "Static server", "nginx 1.27 in the image, Python http.server locally", "Serves images/ and locales/.")
+}
+
+Rel(manifest, images, "Reads")
+Rel(thumbs, manifest, "Reads the list written by")
+Rel(thumbs, images, "Reads the images, writes images/thumbs/")
+Rel(convert, images, "Rewrites in place")
+Rel(locale_checks, locales, "Reads, sorts and moves keys of")
+Rel(text_checks, locales, "Reads")
+Rel(code_refs, images, "Looks up paths in")
+Rel(server, images, "Serves")
+Rel(server, locales, "Serves")
+Rel(frontends, server, "Load translations, images and thumbnails", "HTTPS, through the gateway")
+Rel(media_api, server, "Reads images/manifest.json", "HTTP")
+Rel(locale_checks, workspace, "Reads the sources that use the keys", "File system")
+Rel(code_refs, workspace, "Reads the sources of the frontends", "File system")
+Rel(text_checks, workspace, "Reads the attack tables", "File system")
+Rel(text_checks, mongo, "Reads spells and skill ids", "mongosh")
+
+SHOW_LEGEND()
+@enduml

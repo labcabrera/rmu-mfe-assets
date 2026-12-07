@@ -244,6 +244,8 @@
   "board-view-health-help": "A bar over each token with the hit points it has left: green, yellow from half down, red from a quarter down.",
   "board-view-images": "Images",
   "board-view-images-help": "Tokens with the image of each actor instead of a flat color; the edge keeps the color of the side.",
+  "board-view-names": "Names",
+  "board-view-names-help": "The name of each actor under its token.",
   "board-view-paces": "Movement circles",
   "board-view-paces-help": "Around the selected actor, how far it gets in a phase at each pace.",
   "board-view-paths": "Movement arrows",

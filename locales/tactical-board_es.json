@@ -244,6 +244,8 @@
   "board-view-health-help": "Una barra sobre cada ficha con los puntos de vida que le quedan: verde, amarilla desde la mitad, roja desde un cuarto.",
   "board-view-images": "Imágenes",
   "board-view-images-help": "Fichas con la imagen de cada actor en lugar de un color plano; el borde mantiene el color del bando.",
+  "board-view-names": "Nombres",
+  "board-view-names-help": "El nombre de cada actor bajo su ficha.",
   "board-view-paces": "Círculos de movimiento",
   "board-view-paces-help": "Alrededor del actor seleccionado, hasta dónde llega en una fase a cada ritmo.",
   "board-view-paths": "Flechas de movimiento",

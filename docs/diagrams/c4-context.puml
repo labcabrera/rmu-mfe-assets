@@ -1,0 +1,24 @@
+@startuml c4-context
+!include <C4/C4_Context>
+
+title rmu-mfe-assets - System context
+
+Person(user, "Player or game master", "Uses RMU Engine in the browser.")
+Person(maintainer, "Maintainer", "Adds images and translations and runs the checks.")
+System(assets, "rmu-mfe-assets", "Static images and translation files of RMU Engine.")
+System_Ext(frontends, "RMU micro frontends", "rmu-mfe-shell and the remotes it loads, built with rmu-react-shared-lib.")
+System_Ext(media_api, "rmu-api-media", "Lists the base images and stores the images users upload.")
+System_Ext(gateway, "Gateway", "Caddy of rmu-platform. Publishes this project under /mfe/assets/.")
+System_Ext(workspace, "Workspace checkouts", "Sources of the micro frontends, the shared library and the APIs, and the attack tables.")
+System_Ext(mongo, "Local MongoDB", "Database of the local stack of rmu-platform.")
+
+Rel(user, frontends, "Opens RMU Engine in", "HTTPS")
+Rel(frontends, gateway, "Load translations, images and thumbnails", "HTTPS")
+Rel(gateway, assets, "Forwards /mfe/assets/*", "HTTP")
+Rel(media_api, assets, "Reads images/manifest.json", "HTTP")
+Rel(maintainer, assets, "Edits files, runs the checks, builds the image")
+Rel(assets, workspace, "Checks read the sources and tables of", "File system")
+Rel(assets, mongo, "Checks read spell and skill data from", "mongosh")
+
+SHOW_LEGEND()
+@enduml

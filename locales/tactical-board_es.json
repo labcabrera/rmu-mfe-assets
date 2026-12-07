@@ -254,5 +254,6 @@
   "board-view-weapon-ranges-help": "Alrededor de un actor seleccionado con un arma a distancia, hasta dónde llega cada tramo de alcance y qué modificador da al ataque. Con orientación, solo la mitad hacia la que mira.",
   "board-zoom": "Zoom del mapa",
   "board-zoom-in": "Acercar",
-  "board-zoom-out": "Alejar"
+  "board-zoom-out": "Alejar",
+  "move": "Mover"
 }

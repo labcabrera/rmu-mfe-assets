@@ -2,7 +2,7 @@ IMAGE     ?= labcabrera/rmu-mfe-assets
 IMAGE_TAG ?= local
 
 .DEFAULT_GOAL := help
-.PHONY: help start convert contrast manifest thumbs check check-tables check-spell-texts check-skill-texts spell-source check-namespaces split-locales data-keys check-code docker-build docker-push deploy-aws
+.PHONY: help start convert contrast manifest thumbs check check-tables check-spell-texts check-skill-texts check-trait-texts spell-source check-namespaces split-locales data-keys check-code docker-build docker-push deploy-aws
 
 help: ## Show available targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-18s\033[0m %s\n", $$1, $$2}'
@@ -41,6 +41,10 @@ check-spell-texts: spell-source ## Coverage, orphans and outdated translations o
 check-skill-texts: ## Every system skill has its description in both languages, with the same paragraphs (spec 090; needs the local stack)
 	../rmu-platform/scripts/mongo-migrate.sh scripts/skill-ids.js | sed -n 's/^SKILL //p' > /tmp/rmu-skill-ids.txt
 	node scripts/check-skill-texts.mjs /tmp/rmu-skill-ids.txt
+
+check-trait-texts: ## Every system talent and flaw has its name and its Spanish description (needs the local stack)
+	../rmu-platform/scripts/mongo-migrate.sh scripts/trait-ids.js | sed -n 's/^TRAIT //p' > /tmp/rmu-trait-ids.txt
+	node scripts/check-trait-texts.mjs /tmp/rmu-trait-ids.txt
 
 check-namespaces: ## Check that the keys of an MFE namespace are only used by that MFE (needs the workspace)
 	node scripts/split-locales.mjs --check

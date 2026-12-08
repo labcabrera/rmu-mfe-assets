@@ -387,5 +387,11 @@
     "npc-section-general",
     "npc-source-page",
     "npc-type-megafauna"
+  ],
+  "traits": [
+    "albino",
+    "favor",
+    "noble",
+    "trauma"
   ]
 }

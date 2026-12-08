@@ -604,6 +604,7 @@
   "recruit-flaws-help": "Rolled at random when it was recruited. The character is created with them and only the game master can change or remove them.",
   "recruit-level": "Level {{level}}",
   "recruit-missing": "The recruit is no longer among the ones of the faction.",
+  "recruit-no-flaw-table": "The campaign gives random flaws, but its realm has no flaw table: the recruits will have none. Fill it in the realm, in the warband flaws tab.",
   "recruit-no-races": "No race of the realm of the campaign has warband costs yet. They are set in the realm, in the warband costs tab.",
   "recruit-required": "This campaign is in warband mode: a character is created from a recruit of its faction. Recruit one in the page of the faction.",
   "recruit-reroll-flaws-help": "Rolls the stats and the random flaws again",

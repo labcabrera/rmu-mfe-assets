@@ -604,6 +604,7 @@
   "recruit-flaws-help": "Salieron al azar al reclutarlo. El personaje se crea con ellos y solo el máster puede cambiarlos o quitarlos.",
   "recruit-level": "Nivel {{level}}",
   "recruit-missing": "El recluta ya no está entre los de la facción.",
+  "recruit-no-flaw-table": "La campaña da defectos al azar, pero su reino no tiene tabla de defectos: los reclutas saldrán sin ninguno. Se rellena en el reino, en la pestaña de defectos de banda.",
   "recruit-no-races": "Ninguna raza del reino de la campaña tiene todavía costes de banda. Se fijan en el reino, en la pestaña de costes de banda.",
   "recruit-required": "Esta campaña está en modo banda: un personaje se crea a partir de un recluta de su facción. Recluta uno en la página de la facción.",
   "recruit-reroll-flaws-help": "Repite las estadísticas y también los defectos al azar",

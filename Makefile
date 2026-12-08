@@ -2,7 +2,7 @@ IMAGE     ?= labcabrera/rmu-mfe-assets
 IMAGE_TAG ?= local
 
 .DEFAULT_GOAL := help
-.PHONY: help start convert manifest thumbs check check-tables check-spell-texts check-skill-texts spell-source check-namespaces split-locales data-keys check-code docker-build docker-push deploy-aws
+.PHONY: help start convert contrast manifest thumbs check check-tables check-spell-texts check-skill-texts spell-source check-namespaces split-locales data-keys check-code docker-build docker-push deploy-aws
 
 help: ## Show available targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-18s\033[0m %s\n", $$1, $$2}'
@@ -13,6 +13,10 @@ start: thumbs ## Serve this directory on http://localhost:4000 (the gateway fall
 convert: ## Scale the images not converted yet of images/<c>/ to the app size, in place (c=items weapons armor by default; installs sharp)
 	@[ -d node_modules/sharp ] || npm ci
 	node scripts/convert-images.mjs $(c)
+
+contrast: ## Preview a contrast change of images/<c>/ in preview/<c>/ (c=weapons, f=1.2); w=1 overwrites the images. Not idempotent
+	@[ -d node_modules/sharp ] || npm ci
+	node scripts/contrast-images.mjs $(or $(c),weapons) --factor=$(or $(f),1.2) $(if $(w),--write,)
 
 manifest: ## Write images/manifest.json, the base images that rmu-api-media lists (spec 057)
 	node scripts/build-manifest.mjs

@@ -7,7 +7,8 @@
 // - a key lives in one namespace only: an error for the namespaces of the MFEs (spec 086), a warning between common,
 //   items and traits (common wins, the other copy is never read).
 // `tables` (spec 086) is keyed by the English text of the attack tables, and its English file is empty on purpose, as
-// are those of `spell-names` and `spell-text/<list>` (spec 088).
+// are those of `spell-names` and `spell-text/<list>` (spec 088) and `trait-text` (descriptions of the traits by id: in
+// English the MFEs show the one of the database).
 // Exits 1 on any error. Usage: node scripts/check-locales.mjs [--fix]
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -20,8 +21,8 @@ const FIX = process.argv.includes('--fix');
 // Keys whose text is the same in both languages on purpose (proper nouns, words spelt the same, codes and
 // interpolations), by namespace.
 const ALLOWED = JSON.parse(readFileSync(join(SCRIPTS, 'check-locales-allowlist.json'), 'utf8'));
-// Namespaces keyed by the English text itself: the English file has no keys, only the translations do.
-const KEYED_BY_TEXT = new Set(['tables', 'spell-names']);
+// Namespaces whose English is the key itself or comes from the database: only the translations have keys.
+const KEYED_BY_TEXT = new Set(['tables', 'spell-names', 'trait-text']);
 const SPELL_TEXT = 'spell-text';
 // Read directly by its hook and never through fallbackNS, so its keys (skill ids, spec 090) may match keys elsewhere.
 const ISOLATED = new Set(['skill-text', 'style-ability-text']);

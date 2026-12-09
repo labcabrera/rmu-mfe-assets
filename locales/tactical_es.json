@@ -255,6 +255,8 @@
   "breath-underwater": "Bajo el agua",
   "breath-unprepared": "Sin preparar",
   "bulk-actions-menu": "Acciones sobre varios actores",
+  "called-shot-armor-alert": "La armadura del objetivo no es igual en todo el cuerpo. TA más bajo ({{at}}): {{zones}}.",
+  "called-shot-armor-differs": "Armadura desigual",
   "called-shot-clear-hint": "Vuelve a pulsar la parte para quitar el tiro apuntado.",
   "called-shot-hint": "Pulsa una parte del cuerpo para apuntar a ella.",
   "called-shot-penalty": "Penalización por ataque dirigido",

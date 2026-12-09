@@ -255,6 +255,8 @@
   "breath-underwater": "Underwater",
   "breath-unprepared": "Unprepared",
   "bulk-actions-menu": "Actions on several actors",
+  "called-shot-armor-alert": "The armor of the target is not the same everywhere. Lowest AT ({{at}}): {{zones}}.",
+  "called-shot-armor-differs": "Armor differs",
   "called-shot-clear-hint": "Click the part again to clear the called shot.",
   "called-shot-hint": "Click a part of the body to aim at it.",
   "called-shot-penalty": "Called shot penalty",

@@ -221,6 +221,8 @@
   "board-view-action-markers-help": "To the right of each token, one icon per action its actor has declared this round, in the color of its state: declared, ready to resolve, resolved or failed. A warning marks who has declared none. Free movements are not shown.",
   "board-view-attacks": "Attacks",
   "board-view-attacks-help": "A line from each attacker to its target; dashed until the attack is applied.",
+  "board-view-effects": "Effects",
+  "board-view-effects-help": "The most serious effect of each actor, on the edge of its token. A pale dot means it has more: hover over the token to see them all.",
   "board-view-engagement": "Engagement range",
   "board-view-engagement-help": "Faint zone, in the color of each actor, that its melee weapon reaches. Not for ranged weapons. With a facing, its flanks are a little stronger and its rear the strongest.",
   "board-view-health": "Hit points",

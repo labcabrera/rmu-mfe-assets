@@ -221,6 +221,8 @@
   "board-view-action-markers-help": "A la derecha de cada ficha, un icono por cada acción que su actor ha declarado en esta ronda, con el color de su estado: declarada, lista para resolver, resuelta o fallida. Un aviso marca a quien no ha declarado ninguna. Los movimientos gratuitos no se muestran.",
   "board-view-attacks": "Ataques",
   "board-view-attacks-help": "Una línea de cada atacante a su objetivo; discontinua hasta que se aplica el ataque.",
+  "board-view-effects": "Efectos",
+  "board-view-effects-help": "El efecto más grave de cada personaje, en el borde de su ficha. Un punto claro indica que tiene más: pasa el ratón por la ficha para verlos todos.",
   "board-view-engagement": "Alcance de combate",
   "board-view-engagement-help": "Zona tenue, del color de cada actor, que alcanza su arma cuerpo a cuerpo. No para armas a distancia. Con encaramiento, los flancos se ven algo más marcados y la espalda la que más.",
   "board-view-health": "Puntos de vida",
